@@ -1,0 +1,298 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Kunal Gupta — Web Developer Portfolio</title>
+  <meta name="description" content="Professional portfolio of Kunal Gupta — Web Developer focused on clean UI, animations, and modern web experiences." />
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header role="banner">
+  <div class="brand">
+    <div class="logo">KG</div>
+    <div>
+      <div style="font-weight:800">Kunal Gupta</div>
+      <div style="font-size:12px;color:var(--muted)">Web Developer • UI • Modern Web</div>
+    </div>
+  </div>
+
+  <nav class="nav" role="navigation" aria-label="Main Navigation">
+    <a href="#about">About</a>
+    <a href="#projects">Projects</a>
+    <a href="#skills">Skills</a>
+    <a href="#contact" class="cta">Contact</a>
+  </nav>
+</header>
+
+<main class="container parallax">
+
+<section class="hero" id="home">
+  <div class="hero-left">
+    <div class="headline reveal">
+      <div class="role">Web Developer • Clean UI • JavaScript</div>
+    </div>
+
+    <h1 class="reveal">
+      Hi — I'm <span style="color:var(--accent)">Kunal Gupta</span>.<br>
+      I build modern, pixel-perfect websites.
+    </h1>
+
+    <div class="lead reveal">
+      I focus on crafting responsive, visually accurate, and interactive web experiences.
+      <span class="typed" id="typed"></span><span class="cursor"></span>
+    </div>
+
+    <div class="stats reveal" style="margin-top:22px">
+      <div class="stat">
+        <h3>Hackathons</h3>
+        <p>Multiple participations</p>
+      </div>
+      <div class="stat">
+        <h3>10+</h3>
+        <p>Projects built</p>
+      </div>
+      <div class="stat">
+        <h3>Detail Focused</h3>
+        <p>Real-world UI accuracy</p>
+      </div>
+    </div>
+  </div>
+
+  <aside class="card-hero reveal">
+    <div class="avatar">
+      <svg width="220" height="220" viewBox="0 0 220 220" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <rect x="10" y="10" width="200" height="200" rx="20" fill="url(#g1)" opacity="0.12" />
+        <g transform="translate(30,40)">
+          <circle cx="60" cy="30" r="28" fill="#0b1226" />
+          <rect x="0" y="70" width="120" height="50" rx="10" fill="#071024" />
+               <div class="profile-wrapper">
+                  <img src="profile.jpeg" alt="Kunal Gupta" class="profile-img">
+              </div>
+
+          <text x="8" y="32" font-size="12" fill="#cbd5e1" style="font-weight:700">Kunal Gupta</text>
+          <text x="8" y="48" font-size="10" fill="#94a3b8">Web Developer</text>
+        </g>
+      </svg>
+      <div class="blob"></div>
+    </div>
+
+    <div style="display:flex;justify-content:space-between;margin-top:18px">
+      <div>
+        <div style="font-weight:800">Currently</div>
+        <div style="color:var(--muted);font-size:13px">Building projects & learning React</div>
+      </div>
+     
+    </div>
+  </aside>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="reveal" style="margin-top:36px">
+  <h2>About</h2>
+  <p style="color:var(--muted);max-width:70ch">
+    I am a passionate Web Developer who learns by building real-world replicas of industry-level websites.
+    Through multiple hackathons and hands-on projects, I have developed a strong eye for UI accuracy,
+    clean layouts, and interactive behavior. I enjoy turning complex designs into responsive,
+    high-quality web interfaces using modern technologies.
+  </p>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects" style="margin-top:28px">
+  <h2>Selected Projects</h2>
+  <div class="projects reveal" style="grid-template-columns:repeat(5,1fr)">
+
+
+    <article class="project">
+      <div class="p-img">
+        <img src="asus-preview.png" alt="ASUS Website Preview">
+      </div>
+      <h3>ASUS Website Replica</h3>
+      <p class="muted">A complete visual and structural replica of the official ASUS website.</p>
+      <div class="tags">
+        <span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JS</span><span class="tag">React</span>
+      </div>
+    </article>
+
+    <article class="project">
+      <div class="p-img">
+         <img src="rog.svg" alt="ROG Website Preview">
+      </div>
+      <h3>ROG Website Replica</h3>
+      <p class="muted">A pixel-accurate recreation of the ROG website with interactive sections.</p>
+      <div class="tags">
+        <span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JS</span><span class="tag">React</span>
+      </div>
+    </article>
+
+    <article class="project">
+      <div class="p-img">
+         <img src="allbirds.png" alt="Allbirds Website Preview">
+      </div>
+      <h3>Allbirds Website Replica</h3>
+      <p class="muted">A clean and responsive clone of the Allbirds website design.</p>
+      <div class="tags">
+        <span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JS</span><span class="tag">React</span>
+      </div>
+    </article>
+
+    <article class="project">
+      <div class="p-img">
+        <img src="sentimate.jpg" alt="SentiMate App Preview">
+      </div>
+      <h3>SentiMate</h3>
+      <p class="muted">An emotion-aware online companion that responds based on user emotions.</p>
+      <div class="tags">
+        <span class="tag">JS</span><span class="tag">UI</span><span class="tag">Prototype</span>
+      </div>
+    </article>
+
+    <article class="project">
+      <div class="p-img">
+        <img src="enkylo.png" alt="Enkylo Store Preview">
+      </div>
+
+      <h3>Enkylo</h3>
+      <p class="muted">A modern e-commerce website with animations and interactive UI.</p>
+      <div class="tags">
+        <span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JS</span>
+      </div>
+    </article>
+
+  </div>
+</section>
+<section id="certifications" class="reveal">
+  <h2>Achievements & Certifications</h2>
+
+  <div class="cert-grid">
+
+    <div class="cert-card">
+      <h3>NASA — Galactic Problem Solver</h3>
+      <p class="issuer">NASA International Space Apps Challenge</p>
+      <p class="desc">
+        Recognized as a Galactic Problem Solver during the NASA International Space Apps Challenge for developing an innovative solution as part of a global hackathon.
+      </p>
+    </div>
+
+    <div class="cert-card">
+      <h3>BMU Hackathon — Participation</h3>
+      <p class="issuer">BML Munjal University</p>
+      <p class="desc">
+        Successfully participated in a national-level hackathon hosted by BML Munjal University, collaborating on real-world problem-solving.
+      </p>
+    </div>
+
+    <div class="cert-card">
+      <h3>ABESIT Hackathon — Participation</h3>
+      <p class="issuer">ABESIT College of Engineering</p>
+      <p class="desc">
+        Participated in a competitive hackathon hosted by ABESIT, contributing to hands-on teamwork and rapid-prototype development.
+      </p>
+    </div>
+      <p style="color:var(--muted);margin-top:10px;font-size:14px">
+       These are a few highlighted achievements — more available upon request.
+      </p>
+
+  </div>
+</section>
+
+
+<!-- SKILLS -->
+<section id="skills" style="margin-top:28px" class="reveal">
+  <h2>Skills</h2>
+  <div class="skills" style="max-width:640px">
+    <div class="skill">
+      <div style="display:flex;justify-content:space-between">
+        <strong>HTML</strong><span>95%</span>
+      </div>
+      <div class="bar"><i data-width="95%"></i></div>
+    </div>
+
+    <div class="skill">
+      <div style="display:flex;justify-content:space-between">
+        <strong>CSS</strong><span>90%</span>
+      </div>
+      <div class="bar"><i data-width="90%"></i></div>
+    </div>
+
+    <div class="skill">
+      <div style="display:flex;justify-content:space-between">
+        <strong>JavaScript</strong><span>85%</span>
+      </div>
+      <div class="bar"><i data-width="85%"></i></div>
+    </div>
+
+    <div class="skill">
+      <div style="display:flex;justify-content:space-between">
+        <strong>React JS</strong><span>80%</span>
+      </div>
+      <div class="bar"><i data-width="80%"></i></div>
+    </div>
+
+    <div class="skill">
+      <div style="display:flex;justify-content:space-between">
+        <strong>C / C++</strong><span>75%</span>
+      </div>
+      <div class="bar"><i data-width="75%"></i></div>
+    </div>
+
+    <div class="skill">
+      <div style="display:flex;justify-content:space-between">
+        <strong>Python</strong><span>70%</span>
+      </div>
+      <div class="bar"><i data-width="70%"></i></div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="reveal" style="margin-top:28px">
+  <h2>Get in touch</h2>
+
+  <form id="contact-form" style="max-width:900px">
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:14px">
+      <input type="text" name="name" placeholder="Your name" required>
+      <input type="email" name="email" placeholder="Email" required>
+    </div>
+
+    <input type="text" name="subject" placeholder="Subject" style="margin-top:14px">
+
+    <textarea
+      name="message"
+      placeholder="How can I help?"
+      required
+      style="margin-top:14px;min-height:160px"
+    ></textarea>
+
+    <div style="display:flex;align-items:center;gap:16px;margin-top:16px;flex-wrap:wrap">
+      <button class="btn" type="submit" id="sendBtn">Send message</button>
+
+      <div style="color:var(--muted);font-size:14px">
+        Or reach me via:
+        <a href="mailto:kunalgupta362007@gmail.com" style="color:var(--accent)">Email</a> ·
+        <a href="https://www.linkedin.com/in/kunal-gupta-715a5a32b/" target="_blank" style="color:var(--accent)">LinkedIn</a> ·
+        <a href="https://github.com/KunalGupta3110" target="_blank" style="color:var(--accent)">GitHub</a>
+      </div>
+    </div>
+  </form>
+</section>
+
+
+
+<footer style="margin-top:48px">
+  © <span id="year"></span> Kunal Gupta
+</footer>
+
+</main>
+
+
+
+
+<script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
